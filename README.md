@@ -23,9 +23,9 @@ Any other valid-looking credentials are rejected by the API.
 
 ## GitHub Pages
 
-The repository includes a GitHub Actions workflow that builds and deploys the
-frontend to GitHub Pages on pushes to `main`. In the repository settings, set
-**Pages → Build and deployment → Source** to **GitHub Actions**.
+The GitHub Pages site is published from the `docs` folder on the `main`
+branch. Run `npm run build` to generate the static site there, then commit and
+push the updated `docs` folder to publish changes.
 
 GitHub Pages only serves static files; it does not run the Express API. The
 published login screen therefore cannot authenticate until the API is deployed
